@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Fraunces", serif;
+}
+
+@theme {
+  --font-sans: Barlow, sans-serif;
+  --font-serif: Fraunces, serif;
+}

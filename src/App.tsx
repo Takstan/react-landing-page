@@ -1,0 +1,24 @@
+import Footer from "./components/Footer";
+import Gallery from "./components/Gallery";
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import Services from "./components/Services";
+import Testimonials from "./components/Testimonials";
+
+function App() {
+  return (
+    <>
+      <Header />
+
+      <main>
+        <Hero />
+        <Services />
+        <Testimonials />
+        <Gallery />
+        <Footer />
+      </main>
+    </>
+  );
+}
+
+export default App;
